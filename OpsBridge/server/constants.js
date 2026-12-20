@@ -1,0 +1,9 @@
+export const environments = ['Production', 'Staging', 'Development'];
+export const deploymentStatuses = ['Succeeded', 'Failed', 'Running', 'Rolled back'];
+export const alertStatuses = ['Open', 'Acknowledged', 'Resolved'];
+export const incidentStatuses = ['Open', 'Investigating', 'Resolved'];
+export const severities = ['Critical', 'High', 'Warning', 'Info'];
+export const priorities = ['P1', 'P2', 'P3', 'P4'];
+export const deploymentSources = ['Jenkins', 'GitHub Actions', 'GitLab CI', 'Manual'];
+export const alertSources = ['CloudWatch', 'Prometheus', 'Datadog', 'Manual'];
+export const collections = ['deployments', 'alerts', 'incidents'];
